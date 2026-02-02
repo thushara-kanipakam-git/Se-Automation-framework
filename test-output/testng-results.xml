@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-31T03:03:39 IST" name="Loginsuite" finished-at="2026-01-31T03:03:45 IST" duration-ms="5529">
+    <groups>
+    </groups>
+    <test started-at="2026-01-31T03:03:39 IST" name="LoginTest" finished-at="2026-01-31T03:03:45 IST" duration-ms="5529">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@3cd3e762]" started-at="2026-01-31T03:03:39 IST" name="setup" finished-at="2026-01-31T03:03:44 IST" duration-ms="4297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testvalidation()[pri:0, instance:tests.LoginTest@3cd3e762]" started-at="2026-01-31T03:03:44 IST" name="testvalidation" finished-at="2026-01-31T03:03:45 IST" duration-ms="995" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testvalidation -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.LoginTest@3cd3e762]" started-at="2026-01-31T03:03:45 IST" name="teardown" finished-at="2026-01-31T03:03:45 IST" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- LoginTest -->
+  </suite> <!-- Loginsuite -->
+</testng-results>
